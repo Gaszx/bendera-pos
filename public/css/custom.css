@@ -1,0 +1,82 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+:root {
+    --primary: #4f46e5; /* Ungu Modern */
+    --dark: #1e293b;
+    --light: #f3f4f6;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--light);
+    font-family: 'Inter', sans-serif; /* Font Rapi */
+    color: var(--dark);
+}
+
+/* Sidebar Kiri */
+.sidebar {
+    background: var(--white);
+    min-height: 100vh;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.05); /* Bayangan Halus */
+    position: fixed;
+    width: 250px;
+    z-index: 100;
+}
+
+.brand-logo {
+    font-weight: 800;
+    color: var(--primary);
+    padding: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* Menu Navigasi */
+.nav-link {
+    color: #64748b;
+    padding: 12px 20px;
+    font-weight: 500;
+    transition: all 0.3s;
+    border-radius: 0 25px 25px 0; /* Unik Melengkung */
+    margin-right: 15px;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: var(--primary);
+    color: var(--white);
+    transform: translateX(5px); /* Efek Gerak */
+}
+
+/* Konten Utama */
+.main-content {
+    margin-left: 250px;
+    padding: 30px;
+    transition: all 0.3s;
+}
+
+/* Kartu Unik */
+.card-custom {
+    background: var(--white);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+/* Tombol Keren */
+.btn-primary-custom {
+    background-color: var(--primary);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: white;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+    .sidebar { left: -250px; transition: 0.3s; }
+    .sidebar.active { left: 0; }
+    .main-content { margin-left: 0; }
+}
